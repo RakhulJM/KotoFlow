@@ -1,0 +1,11 @@
+app:
+  name: KotoFlow
+  data_file: kotoflow.db
+  default_language_pair: ja-en
+workflow:
+  require_human_review: true
+  auto_publish: false
+  machine_translation_for_platform_submissions: false
+ocr:
+  backend: manga-ocr
+  enabled_by_default: false
